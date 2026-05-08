@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExportImportMemento.1>
+<VarMeta IMemento.internal.id="uINV_DCDC_clearPWMTrip"/>
+<VarMeta IMemento.internal.id="uINV_DCDC_b1.ff_duty"/>
+<VarMeta IMemento.internal.id="uINV_DCDC_b2.ff_duty"/>
+<VarMeta IMemento.internal.id="uINV_DCDC_b3.ff_duty"/>
+<VarMeta IMemento.internal.id="uINV_DCDC_b4.ff_duty"/>
+<VarMeta IMemento.internal.id="uINV_ACDC_vDC_sensed_FILTER"/>
+<VarMeta IMemento.internal.id="uINV_DCDC_globals.vs_real"/>
+<VarMeta IMemento.internal.id="uINV_DCDC_started"/>
+</ExportImportMemento.1>

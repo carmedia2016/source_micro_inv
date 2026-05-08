@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExportImportMemento.1>
+<VarMeta IMemento.internal.id="uINV_DCAC_clearPWMTrip"/>
+<VarMeta IMemento.internal.id="uINV_DCAC_Amplitude"/>
+<VarMeta IMemento.internal.id="uINV_DCDC_clearPWMTrip"/>
+</ExportImportMemento.1>

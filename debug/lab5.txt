@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExportImportMemento.1>
+<VarMeta IMemento.internal.id="uINV_DCDC_clearPWMTrip"/>
+<VarMeta IMemento.internal.id="uINV_ACDC_vDC_sensed_FILTER"/>
+<VarMeta IMemento.internal.id="uINV_DCDC_globals.vs_real"/>
+<VarMeta IMemento.internal.id="uINV_ACDC_fault"/>
+<VarMeta IMemento.internal.id="uINV_DCDC_started"/>
+</ExportImportMemento.1>

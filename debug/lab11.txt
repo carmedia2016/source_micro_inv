@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExportImportMemento.1>
+<VarMeta IMemento.internal.id="uINV_DCAC_clearPWMTrip"/>
+<VarMeta IMemento.internal.id="uINV_DCAC_Relay_Enable"/>
+<VarMeta IMemento.internal.id="uINV_ACDC_vDC_sensed_NOTCH"/>
+<VarMeta IMemento.internal.id="uINV_ACDC_fault"/>
+<VarMeta IMemento.internal.id="uINV_ACDC_stop"/>
+<VarMeta IMemento.internal.id="uINV_ACDC_vDC_Ref"/>
+<VarMeta IMemento.internal.id="uINV_DCDC_clearPWMTrip"/>
+<VarMeta IMemento.internal.id="uINV_DCDC_b1.current_ref_pu"/>
+<VarMeta IMemento.internal.id="uINV_DCDC_b2.current_ref_pu"/>
+<VarMeta IMemento.internal.id="uINV_DCDC_b3.current_ref_pu"/>
+<VarMeta IMemento.internal.id="uINV_DCDC_b4.current_ref_pu"/>
+<VarMeta IMemento.internal.id="uINV_DCDC_globals.vs_real"/>
+<VarMeta IMemento.internal.id="uINV_ACDC_vDC_Ref_Slewed"/>
+</ExportImportMemento.1>
